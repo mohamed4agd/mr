@@ -1,0 +1,326 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog – Maghreb Rayonnage</title>
+  <meta name="description" content="Articles et conseils sur le stockage industriel, la sécurité des rayonnages et l'optimisation d'entrepôt." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .blog-layout { display: grid; grid-template-columns: 1fr 320px; gap: 40px; align-items: start; }
+    .blog-sidebar { position: sticky; top: 90px; }
+    .sidebar-widget { background: #fff; border-radius: 10px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,.07); margin-bottom: 24px; }
+    .sidebar-widget h4 { font-size: 16px; font-weight: 800; color: var(--navy); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--orange); }
+    .sidebar-widget ul li { padding: 8px 0; border-bottom: 1px solid var(--mid-gray); font-size: 14px; }
+    .sidebar-widget ul li:last-child { border: none; }
+    .sidebar-widget ul li a { color: var(--text-muted); transition: color .2s; }
+    .sidebar-widget ul li a:hover { color: var(--orange); }
+    .sidebar-widget ul li span { float: right; background: var(--orange); color: #fff; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 10px; }
+    .search-box { display: flex; gap: 8px; }
+    .search-box input { flex: 1; padding: 10px 14px; border: 1.5px solid var(--mid-gray); border-radius: 6px; font-size: 14px; }
+    .search-box button { background: var(--orange); color: #fff; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-size: 16px; }
+    .featured-post { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.12); margin-bottom: 30px; position: relative; }
+    .featured-post img { width: 100%; height: 340px; object-fit: cover; }
+    .featured-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,.85)); padding: 30px 24px 24px; color: #fff; }
+    .featured-overlay .cat { background: var(--orange); color: #fff; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 12px; display: inline-block; margin-bottom: 10px; }
+    .featured-overlay h2 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+    .featured-overlay p { font-size: 14px; opacity: .85; }
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag-cloud a { background: var(--light-gray); color: var(--text-muted); padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; transition: background .2s, color .2s; }
+    .tag-cloud a:hover { background: var(--orange); color: #fff; }
+    @media (max-width: 860px) { .blog-layout { grid-template-columns: 1fr; } .blog-sidebar { position: static; } }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📞 <a href="tel:+212522351109">+212 5 22 35 11 09</a></span>
+      <span>✉️ <a href="mailto:contact@maghreb-rayonnage.ma">contact@maghreb-rayonnage.ma</a></span>
+    </div>
+    <div class="topbar-right">
+      <span>🕐 Lun – Sam : 8h00 – 18h00</span>
+      <span>📍 80 Bd Moulay Slimane, Casablanca</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo-1.png" alt="Maghreb Rayonnage" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+        <div class="logo-text" style="display:none;">Maghreb <span>Rayonnage</span></div>
+      </a>
+      <button class="burger"><span></span><span></span><span></span></button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../entreprise/index.html">Entreprise ▾</a>
+            <ul class="dropdown">
+              <li><a href="../entreprise/index.html#qualite">Charte Qualité</a></li>
+              <li><a href="../entreprise/index.html#valeurs">Valeurs Humaines</a></li>
+              <li><a href="../entreprise/index.html#securite">Sécurité</a></li>
+              <li><a href="../entreprise/index.html#qhse">QHSE</a></li>
+            </ul>
+          </li>
+          <li><a href="../produits/index.html">Produits ▾</a>
+            <ul class="dropdown">
+              <li><a href="../produits/index.html#lourd">Rayonnage Lourd</a></li>
+              <li><a href="../produits/index.html#mi-lourd">Rayonnage Mi-lourd</a></li>
+              <li><a href="../produits/index.html#leger">Rayonnage Léger</a></li>
+              <li><a href="../produits/index.html#cantilever">Cantilever</a></li>
+            </ul>
+          </li>
+          <li><a href="../services/index.html">Services ▾</a>
+            <ul class="dropdown">
+              <li><a href="../services/index.html#audit">Audit Sécurité</a></li>
+              <li><a href="../services/index.html#montage">Démontage et Montage</a></li>
+              <li><a href="../services/index.html#epoxy">Sol Résine Époxy</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html" class="active">Blog</a></li>
+          <li><a href="../contact/index.html" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Blog & Actualités</h1>
+    <p>Conseils, guides et actualités sur le stockage industriel et la logistique</p>
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> <span>›</span> Blog</div>
+  </div>
+</div>
+
+<section style="padding:60px 0;background:#fff;">
+  <div class="container">
+
+    <!-- Article vedette -->
+    <div class="featured-post">
+      <img src="../images/hero-image.jpeg" alt="Article vedette" onerror="this.src='https://via.placeholder.com/1200x340/1a2a4a/fff?text=Article+Vedette'" />
+      <div class="featured-overlay">
+        <span class="cat">Sécurité</span>
+        <h2>Comment réaliser l'inspection sécurité de vos rayonnages ?</h2>
+        <p>Guide complet pour auditer et maintenir vos installations de stockage en toute conformité avec la norme EN 15635.</p>
+      </div>
+    </div>
+
+    <div class="blog-layout">
+      <!-- ARTICLES -->
+      <div>
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/rayonnage-lourd.jpg" alt="Rayonnage lourd" onerror="this.src='https://via.placeholder.com/400x200/1a2a4a/fff?text=Rayonnage+Lourd'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Produits</div>
+              <h3>Rayonnage lourd : comment choisir la bonne configuration ?</h3>
+              <p>Capacité de charge, hauteur, allée de circulation... Les critères clés pour dimensionner votre rayonnage à palettes.</p>
+              <div class="blog-meta">
+                <span>📅 15 janvier 2024</span>
+                <span>⏱ 5 min de lecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/rayonnage-accumulation.jpg" alt="Optimiser entrepôt" onerror="this.src='https://via.placeholder.com/400x200/e8610c/fff?text=Optimisation+Entrep%C3%B4t'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Optimisation</div>
+              <h3>5 astuces pour optimiser l'espace de votre entrepôt</h3>
+              <p>Des solutions simples et efficaces pour exploiter au maximum votre surface de stockage disponible.</p>
+              <div class="blog-meta">
+                <span>📅 28 février 2024</span>
+                <span>⏱ 4 min de lecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/demontage-active.png" alt="Sécurité rayonnage" onerror="this.src='https://via.placeholder.com/400x200/243b6e/fff?text=S%C3%A9curit%C3%A9'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Sécurité</div>
+              <h3>Norme EN 15635 : ce que vous devez savoir</h3>
+              <p>Tout sur la norme européenne de sécurité des rayonnages et vos obligations légales en tant qu'exploitant.</p>
+              <div class="blog-meta">
+                <span>📅 10 mars 2024</span>
+                <span>⏱ 6 min de lecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/epoxy.png" alt="Sol époxy" onerror="this.src='https://via.placeholder.com/400x200/1a2a4a/fff?text=Sol+%C3%89poxy'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Aménagement</div>
+              <h3>Sol résine époxy : avantages et guide d'entretien</h3>
+              <p>Pourquoi choisir l'époxy pour votre sol industriel et comment l'entretenir pour le garder comme neuf.</p>
+              <div class="blog-meta">
+                <span>📅 5 avril 2024</span>
+                <span>⏱ 4 min de lecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/rayonnage-mi-lourd.jpg" alt="FIFO LIFO" onerror="this.src='https://via.placeholder.com/400x200/e8610c/fff?text=FIFO+vs+LIFO'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Logistique</div>
+              <h3>FIFO vs LIFO : quelle gestion de stock pour votre activité ?</h3>
+              <p>Comprenez les différences entre ces deux méthodes et choisissez celle qui correspond à votre flux de marchandises.</p>
+              <div class="blog-meta">
+                <span>📅 20 avril 2024</span>
+                <span>⏱ 5 min de lecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-img">
+              <img src="../images/plateforme.jpg" alt="Plateforme industrielle" onerror="this.src='https://via.placeholder.com/400x200/243b6e/fff?text=Plateforme+Industrielle'" />
+            </div>
+            <div class="blog-info">
+              <div class="blog-cat">Produits</div>
+              <h3>Plateforme industrielle : doublez votre surface sans déménager</h3>
+              <p>La plateforme de stockage est souvent la solution la plus économique pour gagner de l'espace en entrepôt.</p>
+              <div class="blog-meta">
+                <span>📅 12 mai 2024</span>
+                <span>⏱ 3 min de lecture</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:40px;">
+          <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:6px;background:var(--orange);color:#fff;font-weight:700;">1</a>
+          <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:6px;background:var(--light-gray);color:var(--navy);font-weight:700;">2</a>
+          <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:6px;background:var(--light-gray);color:var(--navy);font-weight:700;">3</a>
+          <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:6px;background:var(--light-gray);color:var(--navy);font-weight:700;">→</a>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <h4>Rechercher</h4>
+          <div class="search-box">
+            <input type="text" placeholder="Rechercher un article..." />
+            <button>🔍</button>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Catégories</h4>
+          <ul>
+            <li><a href="#">Produits <span>8</span></a></li>
+            <li><a href="#">Sécurité <span>5</span></a></li>
+            <li><a href="#">Optimisation <span>4</span></a></li>
+            <li><a href="#">Logistique <span>6</span></a></li>
+            <li><a href="#">Aménagement <span>3</span></a></li>
+            <li><a href="#">Actualités <span>7</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Articles récents</h4>
+          <ul>
+            <li><a href="#">Plateforme industrielle : doublez votre surface sans déménager</a></li>
+            <li><a href="#">FIFO vs LIFO : quelle gestion de stock ?</a></li>
+            <li><a href="#">Sol résine époxy : avantages et guide d'entretien</a></li>
+            <li><a href="#">Norme EN 15635 : ce que vous devez savoir</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Tags</h4>
+          <div class="tag-cloud">
+            <a href="#">Rayonnage</a>
+            <a href="#">Stockage</a>
+            <a href="#">Sécurité</a>
+            <a href="#">Entrepôt</a>
+            <a href="#">FIFO</a>
+            <a href="#">ISO 9001</a>
+            <a href="#">Époxy</a>
+            <a href="#">Palette</a>
+            <a href="#">Logistique</a>
+            <a href="#">Maroc</a>
+            <a href="#">Casablanca</a>
+          </div>
+        </div>
+
+        <div style="background:var(--orange);border-radius:10px;padding:24px;text-align:center;color:#fff;">
+          <div style="font-size:36px;margin-bottom:10px;">💬</div>
+          <h4 style="font-size:17px;font-weight:800;margin-bottom:10px;">Besoin d'un conseil ?</h4>
+          <p style="font-size:13.5px;opacity:.9;margin-bottom:16px;">Nos experts répondent à toutes vos questions gratuitement.</p>
+          <a href="../contact/index.html" style="display:block;background:#fff;color:var(--orange);font-weight:700;padding:10px 20px;border-radius:6px;font-size:14px;">Nous contacter</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-text">Maghreb <span>Rayonnage</span></div>
+        <p>Leader marocain des solutions de stockage industriel depuis plus de 20 ans.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Catégories Blog</h4>
+        <ul>
+          <li><a href="#">Produits</a></li>
+          <li><a href="#">Sécurité</a></li>
+          <li><a href="#">Optimisation</a></li>
+          <li><a href="#">Logistique</a></li>
+          <li><a href="#">Aménagement</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="../produits/index.html#lourd">Rayonnage Lourd</a></li>
+          <li><a href="../produits/index.html#mi-lourd">Rayonnage Mi-lourd</a></li>
+          <li><a href="../produits/index.html#leger">Rayonnage Léger</a></li>
+          <li><a href="../produits/index.html#cantilever">Cantilever</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+212522351109">📞 +212 5 22 35 11 09</a></li>
+          <li><a href="mailto:contact@maghreb-rayonnage.ma">✉️ contact@maghreb-rayonnage.ma</a></li>
+          <li><a href="../contact/index.html">📍 80 Bd Moulay Slimane, Casablanca</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Maghreb Rayonnage – Tous droits réservés</span>
+      <span>Certifié ISO 9001 | CE | QHSE</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

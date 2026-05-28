@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#e8e8e8"/>
+  <!-- Sol époxy -->
+  <rect x="0" y="180" width="600" height="180" fill="#e0e4ea"/>
+  <!-- Reflet brillant -->
+  <rect x="0" y="180" width="600" height="40" fill="white" opacity="0.3"/>
+  <!-- Marquage au sol -->
+  <rect x="50" y="200" width="8" height="160" fill="#e8610c"/>
+  <rect x="542" y="200" width="8" height="160" fill="#e8610c"/>
+  <rect x="50" y="200" width="500" height="8" fill="#e8610c"/>
+  <rect x="180" y="208" width="8" height="152" fill="#1a2a4a" opacity="0.5"/>
+  <rect x="310" y="208" width="8" height="152" fill="#1a2a4a" opacity="0.5"/>
+  <rect x="440" y="208" width="8" height="152" fill="#1a2a4a" opacity="0.5"/>
+  <!-- Mur -->
+  <rect x="0" y="0" width="600" height="190" fill="#f8f8f8"/>
+  <line x1="0" y1="190" x2="600" y2="190" stroke="#ccc" stroke-width="2"/>
+  <!-- Applicateur -->
+  <rect x="260" y="120" width="80" height="14" fill="#1a2a4a" rx="3"/>
+  <rect x="295" y="134" width="10" height="50" fill="#1a2a4a" rx="2"/>
+  <rect x="270" y="184" width="60" height="10" fill="#e8610c" rx="2"/>
+  <!-- Brillance -->
+  <ellipse cx="300" cy="230" rx="150" ry="20" fill="white" opacity="0.2"/>
+  <text x="300" y="350" font-family="Arial,sans-serif" font-size="16" fill="#1a2a4a" text-anchor="middle" font-weight="bold">Sol Résine Époxy</text>
+</svg>

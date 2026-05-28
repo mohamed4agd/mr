@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#243b6e"/>
+  <rect x="50" y="50" width="14" height="260" fill="#e8610c"/>
+  <rect x="180" y="50" width="14" height="260" fill="#e8610c"/>
+  <rect x="310" y="50" width="14" height="260" fill="#e8610c"/>
+  <rect x="440" y="50" width="14" height="260" fill="#e8610c"/>
+  <rect x="50" y="90" width="404" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="140" width="404" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="190" width="404" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="240" width="404" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="290" width="404" height="10" fill="#c4520a" rx="2"/>
+  <rect x="64" y="100" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="194" y="100" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="324" y="100" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="64" y="150" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="194" y="150" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="324" y="150" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="64" y="200" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="194" y="200" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <rect x="324" y="200" width="116" height="40" fill="#1a2a4a" rx="3" opacity="0.8"/>
+  <text x="300" y="335" font-family="Arial,sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Rayonnage Mi-lourd</text>
+</svg>

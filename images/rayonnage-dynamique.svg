@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#243b6e"/>
+  <rect x="50" y="40" width="12" height="280" fill="#e8610c"/>
+  <rect x="540" y="40" width="12" height="280" fill="#e8610c"/>
+  <rect x="50" y="80" width="502" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="160" width="502" height="10" fill="#c4520a" rx="2"/>
+  <rect x="50" y="240" width="502" height="10" fill="#c4520a" rx="2"/>
+  <!-- Rouleaux -->
+  <circle cx="100" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="150" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="200" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="250" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="300" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="350" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="400" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="450" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="500" cy="90" r="8" fill="#e8610c"/>
+  <circle cx="100" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="150" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="200" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="250" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="300" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="350" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="400" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="450" cy="170" r="8" fill="#e8610c"/>
+  <circle cx="500" cy="170" r="8" fill="#e8610c"/>
+  <!-- Palettes sur rouleaux -->
+  <rect x="62" y="100" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <rect x="62" y="180" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <rect x="210" y="100" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <rect x="210" y="180" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <rect x="360" y="100" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <rect x="360" y="180" width="130" height="60" fill="#2a4a8e" rx="3"/>
+  <!-- Flèches -->
+  <text x="510" y="135" font-family="Arial" font-size="28" fill="#e8610c">→</text>
+  <text x="510" y="215" font-family="Arial" font-size="28" fill="#e8610c">→</text>
+  <text x="300" y="340" font-family="Arial,sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Rayonnage Dynamique</text>
+</svg>

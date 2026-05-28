@@ -1,0 +1,307 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Maghreb Rayonnage</title>
+  <meta name="description" content="Contactez Maghreb Rayonnage pour un devis gratuit. Téléphone, email, formulaire de contact et plan d'accès." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .map-container { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.12); margin-top: 40px; }
+    .map-container iframe { width: 100%; height: 380px; border: none; display: block; }
+    .faq-item { background: #fff; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.06); overflow: hidden; }
+    .faq-q { padding: 18px 20px; font-weight: 700; color: var(--navy); cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 15px; }
+    .faq-q:hover { background: #fef8f4; }
+    .faq-a { padding: 0 20px 16px; font-size: 14px; color: var(--text-muted); display: none; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-q { color: var(--orange); }
+    .faq-arrow { font-size: 18px; transition: transform .3s; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .contact-hours { background: var(--navy); color: #fff; border-radius: 10px; padding: 24px; margin-top: 24px; }
+    .contact-hours h4 { font-size: 16px; font-weight: 700; margin-bottom: 14px; color: var(--orange); }
+    .hours-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 14px; }
+    .hours-row:last-child { border: none; }
+    .hours-row .day { opacity: .8; }
+    .hours-row .time { font-weight: 600; color: #fff; }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📞 <a href="tel:+212522351109">+212 5 22 35 11 09</a></span>
+      <span>✉️ <a href="mailto:contact@maghreb-rayonnage.ma">contact@maghreb-rayonnage.ma</a></span>
+    </div>
+    <div class="topbar-right">
+      <span>🕐 Lun – Sam : 8h00 – 18h00</span>
+      <span>📍 80 Bd Moulay Slimane, Casablanca</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo-1.png" alt="Maghreb Rayonnage" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+        <div class="logo-text" style="display:none;">Maghreb <span>Rayonnage</span></div>
+      </a>
+      <button class="burger"><span></span><span></span><span></span></button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../entreprise/index.html">Entreprise ▾</a>
+            <ul class="dropdown">
+              <li><a href="../entreprise/index.html#qualite">Charte Qualité</a></li>
+              <li><a href="../entreprise/index.html#valeurs">Valeurs Humaines</a></li>
+              <li><a href="../entreprise/index.html#securite">Sécurité</a></li>
+              <li><a href="../entreprise/index.html#qhse">QHSE</a></li>
+            </ul>
+          </li>
+          <li><a href="../produits/index.html">Produits ▾</a>
+            <ul class="dropdown">
+              <li><a href="../produits/index.html#lourd">Rayonnage Lourd</a></li>
+              <li><a href="../produits/index.html#mi-lourd">Rayonnage Mi-lourd</a></li>
+              <li><a href="../produits/index.html#leger">Rayonnage Léger</a></li>
+              <li><a href="../produits/index.html#cantilever">Cantilever</a></li>
+            </ul>
+          </li>
+          <li><a href="../services/index.html">Services ▾</a>
+            <ul class="dropdown">
+              <li><a href="../services/index.html#audit">Audit Sécurité</a></li>
+              <li><a href="../services/index.html#montage">Démontage et Montage</a></li>
+              <li><a href="../services/index.html#epoxy">Sol Résine Époxy</a></li>
+            </ul>
+          </li>
+          <li><a href="../blog/index.html">Blog</a></li>
+          <li><a href="index.html" class="nav-cta active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Contactez-nous</h1>
+    <p>Notre équipe est à votre disposition pour répondre à toutes vos questions et établir votre devis gratuit</p>
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> <span>›</span> Contact</div>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" style="padding:70px 0;">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- INFOS -->
+      <div>
+        <div class="contact-info">
+          <h3>Nos coordonnées</h3>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Téléphone</strong>
+              <span><a href="tel:+212522351109" style="color:var(--orange);">+212 5 22 35 11 09</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span><a href="mailto:contact@maghreb-rayonnage.ma" style="color:var(--orange);">contact@maghreb-rayonnage.ma</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adresse</strong>
+              <span>80 Bd Moulay Slimane<br>Casablanca, Maroc</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <strong>Site Web</strong>
+              <span><a href="https://maghreb-rayonnage.ma" style="color:var(--orange);" target="_blank">maghreb-rayonnage.ma</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-hours">
+          <h4>🕐 Horaires d'ouverture</h4>
+          <div class="hours-row"><span class="day">Lundi – Vendredi</span><span class="time">08h00 – 18h00</span></div>
+          <div class="hours-row"><span class="day">Samedi</span><span class="time">08h00 – 13h00</span></div>
+          <div class="hours-row"><span class="day">Dimanche</span><span class="time">Fermé</span></div>
+        </div>
+
+        <div style="margin-top:24px;">
+          <h4 style="color:var(--navy);font-size:16px;font-weight:800;margin-bottom:14px;">Suivez-nous</h4>
+          <div style="display:flex;gap:12px;">
+            <a href="#" style="display:flex;align-items:center;gap:8px;background:#1877f2;color:#fff;padding:9px 16px;border-radius:6px;font-size:13px;font-weight:600;">f Facebook</a>
+            <a href="#" style="display:flex;align-items:center;gap:8px;background:#0077b5;color:#fff;padding:9px 16px;border-radius:6px;font-size:13px;font-weight:600;">in LinkedIn</a>
+            <a href="#" style="display:flex;align-items:center;gap:8px;background:#e1306c;color:#fff;padding:9px 16px;border-radius:6px;font-size:13px;font-weight:600;">📷 Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULAIRE -->
+      <div class="contact-form">
+        <h3 style="color:var(--navy);font-size:20px;font-weight:800;margin-bottom:22px;">Envoyer un message</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required />
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="+212 6 XX XX XX XX" />
+          </div>
+          <div class="form-group">
+            <label for="sujet">Sujet *</label>
+            <select id="sujet" name="sujet" required>
+              <option value="">-- Sélectionnez un sujet --</option>
+              <option value="devis">Demande de devis</option>
+              <option value="rayonnage-lourd">Rayonnage Lourd</option>
+              <option value="rayonnage-mi-lourd">Rayonnage Mi-lourd</option>
+              <option value="rayonnage-leger">Rayonnage Léger</option>
+              <option value="cantilever">Rayonnage Cantilever</option>
+              <option value="plateforme">Plateforme de stockage</option>
+              <option value="audit">Audit Sécurité</option>
+              <option value="montage">Démontage / Montage</option>
+              <option value="epoxy">Sol Résine Époxy</option>
+              <option value="autre">Autre demande</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet, vos besoins en surface, en capacité de charge, ou posez-nous vos questions..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:15px;padding:14px;">
+            Envoyer le message →
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.8!2d-7.6189!3d33.5883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBd+Moulay+Slimane%2C+Casablanca!5e0!3m2!1sfr!2sma!4v1"
+        title="Localisation Maghreb Rayonnage - Casablanca"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--light-gray);padding:70px 0;">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag">Questions fréquentes</span>
+      <h2>FAQ</h2>
+      <p>Les réponses aux questions les plus courantes</p>
+      <div class="divider"></div>
+    </div>
+    <div style="max-width:800px;margin:0 auto;">
+      <div class="faq-item open">
+        <div class="faq-q">Quel est le délai de livraison ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Le délai de livraison dépend de la taille et de la complexité du projet. En général, nous livrons et installons sous 2 à 4 semaines après validation de la commande. Pour les projets urgents, nous pouvons accélérer les délais sur demande.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Proposez-vous des devis gratuits ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Oui, tous nos devis sont gratuits et sans engagement. Il vous suffit de nous contacter par téléphone, email ou via le formulaire de contact. Un de nos experts vous recontactera dans les 24h.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Intervenez-vous sur tout le Maroc ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Oui, nous intervenons sur tout le territoire marocain : Casablanca, Rabat, Marrakech, Tanger, Fès, Agadir, Oujda et toutes les autres villes. Nos équipes se déplacent partout où vous en avez besoin.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Quelle garantie offrez-vous sur vos produits ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Tous nos rayonnages sont garantis 2 ans pièces et main-d'œuvre. Nos produits sont certifiés CE et conformes aux normes EN 15512 et EN 15635. En cas de problème, notre service après-vente intervient rapidement.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Pouvez-vous reprendre nos anciens rayonnages ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Oui, nous proposons un service de rachat et de reprise de rayonnages d'occasion. Selon l'état, nous pouvons les reprendre, les reconditionner ou vous proposer une valorisation. Contactez-nous pour une évaluation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Proposez-vous du rayonnage d'occasion ? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Nous disposons régulièrement de stocks de rayonnages reconditionnés à prix réduit. Ces produits sont vérifiés, nettoyés et conformes aux normes de sécurité. N'hésitez pas à nous demander notre stock disponible.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-text">Maghreb <span>Rayonnage</span></div>
+        <p>Leader marocain des solutions de stockage industriel depuis plus de 20 ans.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="../entreprise/index.html#qualite">Charte Qualité</a></li>
+          <li><a href="../entreprise/index.html#valeurs">Valeurs Humaines</a></li>
+          <li><a href="../entreprise/index.html#securite">Sécurité</a></li>
+          <li><a href="../entreprise/index.html#qhse">QHSE</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="../produits/index.html#lourd">Rayonnage Lourd</a></li>
+          <li><a href="../produits/index.html#mi-lourd">Rayonnage Mi-lourd</a></li>
+          <li><a href="../produits/index.html#leger">Rayonnage Léger</a></li>
+          <li><a href="../produits/index.html#cantilever">Cantilever</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+212522351109">📞 +212 5 22 35 11 09</a></li>
+          <li><a href="mailto:contact@maghreb-rayonnage.ma">✉️ contact@maghreb-rayonnage.ma</a></li>
+          <li><a href="#">📍 80 Bd Moulay Slimane, Casablanca</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Maghreb Rayonnage – Tous droits réservés</span>
+      <span>Certifié ISO 9001 | CE | QHSE</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>

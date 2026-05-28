@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#f0f4f0"/>
+  <!-- Palette PVC vue 3D -->
+  <!-- Face supérieure -->
+  <polygon points="150,80 450,80 550,160 250,160" fill="#e8610c"/>
+  <!-- Face droite -->
+  <polygon points="450,80 550,160 550,230 450,150" fill="#c4520a"/>
+  <!-- Face gauche -->
+  <polygon points="150,80 250,160 250,230 150,150" fill="#d05a0a"/>
+  <!-- Dessus surface -->
+  <line x1="183" y1="90" x2="483" y2="90" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <line x1="216" y1="100" x2="516" y2="100" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <line x1="249" y1="110" x2="519" y2="110" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <line x1="282" y1="120" x2="518" y2="120" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <line x1="315" y1="130" x2="515" y2="130" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <line x1="348" y1="140" x2="510" y2="140" stroke="#c4520a" stroke-width="2" opacity="0.5"/>
+  <!-- Pieds PVC -->
+  <rect x="175" y="150" width="60" height="60" fill="#c4520a" rx="4"/>
+  <rect x="320" y="150" width="60" height="60" fill="#c4520a" rx="4"/>
+  <rect x="455" y="175" width="60" height="55" fill="#a33e07" rx="4"/>
+  <!-- Label "PVC" -->
+  <rect x="260" y="95" width="80" height="30" fill="white" rx="4" opacity="0.8"/>
+  <text x="300" y="116" font-family="Arial,sans-serif" font-size="16" fill="#e8610c" text-anchor="middle" font-weight="bold">PVC</text>
+  <text x="300" y="340" font-family="Arial,sans-serif" font-size="16" fill="#1a2a4a" text-anchor="middle" font-weight="bold">Palette PVC</text>
+</svg>

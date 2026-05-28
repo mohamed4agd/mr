@@ -1,0 +1,532 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produits – Maghreb Rayonnage</title>
+  <meta name="description" content="Gamme complète de rayonnages industriels : lourd, mi-lourd, léger, cantilever, accumulation, plateformes, mobilier industriel." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .product-section { padding: 60px 0; }
+    .product-section:nth-child(even) { background: var(--light-gray); }
+    .product-section:nth-child(odd) { background: #fff; }
+    .product-header { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
+    .product-header .num { width: 44px; height: 44px; background: var(--orange); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; flex-shrink: 0; }
+    .product-header h2 { font-size: 26px; font-weight: 800; color: var(--navy); }
+    .specs-table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 14px; }
+    .specs-table th { background: var(--navy); color: #fff; padding: 10px 14px; text-align: left; font-weight: 600; }
+    .specs-table td { padding: 9px 14px; border-bottom: 1px solid var(--mid-gray); color: var(--text-muted); }
+    .specs-table tr:nth-child(even) td { background: var(--light-gray); }
+    .product-tag { display: inline-block; background: #fff3eb; color: var(--orange); font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 12px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: .5px; }
+    .cat-nav { background: var(--navy); padding: 16px 0; position: sticky; top: 72px; z-index: 50; }
+    .cat-nav .container { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+    .cat-nav a { color: rgba(255,255,255,.75); font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 4px; transition: background .2s, color .2s; white-space: nowrap; }
+    .cat-nav a:hover { background: var(--orange); color: #fff; }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📞 <a href="tel:+212522351109">+212 5 22 35 11 09</a></span>
+      <span>✉️ <a href="mailto:contact@maghreb-rayonnage.ma">contact@maghreb-rayonnage.ma</a></span>
+    </div>
+    <div class="topbar-right">
+      <span>🕐 Lun – Sam : 8h00 – 18h00</span>
+      <span>📍 80 Bd Moulay Slimane, Casablanca</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo-1.png" alt="Maghreb Rayonnage" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+        <div class="logo-text" style="display:none;">Maghreb <span>Rayonnage</span></div>
+      </a>
+      <button class="burger"><span></span><span></span><span></span></button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../entreprise/index.html">Entreprise ▾</a>
+            <ul class="dropdown">
+              <li><a href="../entreprise/index.html#qualite">Charte Qualité</a></li>
+              <li><a href="../entreprise/index.html#valeurs">Valeurs Humaines</a></li>
+              <li><a href="../entreprise/index.html#securite">Sécurité</a></li>
+              <li><a href="../entreprise/index.html#qhse">QHSE</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html" class="active">Produits ▾</a>
+            <ul class="dropdown">
+              <li><a href="#lourd">Rayonnage Lourd</a></li>
+              <li><a href="#mi-lourd">Rayonnage Mi-lourd</a></li>
+              <li><a href="#leger">Rayonnage Léger</a></li>
+              <li><a href="#cantilever">Rayonnage Cantilever</a></li>
+              <li><a href="#accumulation">Rayonnage Accumulation</a></li>
+              <li><a href="#plateforme">Plateforme</a></li>
+              <li><a href="#dynamique">Rayonnages Dynamiques</a></li>
+              <li><a href="#platelage">Platelage Filaire</a></li>
+              <li><a href="#palette">Palette PVC</a></li>
+              <li><a href="#casiers">Casiers / Vestiaires</a></li>
+              <li><a href="#retention">Bac de Rétention</a></li>
+              <li><a href="#mobilier">Mobilier Industriel</a></li>
+            </ul>
+          </li>
+          <li><a href="../services/index.html">Services ▾</a>
+            <ul class="dropdown">
+              <li><a href="../services/index.html#audit">Audit Sécurité</a></li>
+              <li><a href="../services/index.html#montage">Démontage et Montage</a></li>
+              <li><a href="../services/index.html#epoxy">Sol Résine Époxy</a></li>
+            </ul>
+          </li>
+          <li><a href="../blog/index.html">Blog</a></li>
+          <li><a href="../contact/index.html" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Nos Produits</h1>
+    <p>Une gamme complète de solutions de stockage pour tous vos besoins industriels et commerciaux</p>
+    <div class="breadcrumb"><a href="../index.html">Accueil</a> <span>›</span> Produits</div>
+  </div>
+</div>
+
+<!-- CATÉGORIE NAV -->
+<div class="cat-nav">
+  <div class="container">
+    <a href="#lourd">Lourd</a>
+    <a href="#mi-lourd">Mi-lourd</a>
+    <a href="#leger">Léger</a>
+    <a href="#cantilever">Cantilever</a>
+    <a href="#accumulation">Accumulation</a>
+    <a href="#plateforme">Plateforme</a>
+    <a href="#dynamique">Dynamique</a>
+    <a href="#platelage">Platelage</a>
+    <a href="#palette">Palette PVC</a>
+    <a href="#casiers">Casiers</a>
+    <a href="#retention">Rétention</a>
+    <a href="#mobilier">Mobilier</a>
+  </div>
+</div>
+
+<!-- 1. RAYONNAGE LOURD -->
+<section class="product-section" id="lourd">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">Haute capacité</span>
+        <div class="product-header">
+          <div class="num">1</div>
+          <h2>Rayonnage Lourd</h2>
+        </div>
+        <p>Le rayonnage à palettes (ou rayonnage lourd) est la solution de stockage la plus utilisée dans les entrepôts. Il permet un accès direct et immédiat à chaque palette.</p>
+        <p>Adapté aux chariots élévateurs frontaux, rétractables ou tridirectionnels, ce système offre une grande flexibilité de configuration.</p>
+        <ul>
+          <li>Capacité jusqu'à 3 500 kg par niveau</li>
+          <li>Hauteur jusqu'à 12 m</li>
+          <li>Compatible avec tous types de chariots</li>
+          <li>Modulable et extensible à tout moment</li>
+          <li>Protections anti-chocs disponibles</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Caractéristique</th><th>Valeur</th></tr>
+          <tr><td>Charge par niveau</td><td>500 – 3 500 kg</td></tr>
+          <tr><td>Hauteur max.</td><td>jusqu'à 12 m</td></tr>
+          <tr><td>Largeur de travée</td><td>2 300 – 3 600 mm</td></tr>
+          <tr><td>Profondeur</td><td>800 – 1 100 mm</td></tr>
+        </table>
+      </div>
+      <div class="img-block">
+        <img src="../images/rayonnage-lourd.jpg" alt="Rayonnage Lourd" onerror="this.src='https://via.placeholder.com/600x360/1a2a4a/fff?text=Rayonnage+Lourd'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. RAYONNAGE MI-LOURD -->
+<section class="product-section" id="mi-lourd">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/rayonnage-mi-lourd.jpg" alt="Rayonnage Mi-lourd" onerror="this.src='https://via.placeholder.com/600x360/e8610c/fff?text=Rayonnage+Mi-lourd'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Polyvalent</span>
+        <div class="product-header">
+          <div class="num">2</div>
+          <h2>Rayonnage Mi-lourd</h2>
+        </div>
+        <p>Le rayonnage mi-lourd est idéal pour le stockage manuel de charges moyennes. Robuste et flexible, il s'adapte à une grande variété d'environnements.</p>
+        <p>Utilisé dans les entrepôts, ateliers, commerces et zones de picking, ce rayonnage offre un excellent rapport qualité-prix.</p>
+        <ul>
+          <li>Capacité de 150 à 500 kg par tablette</li>
+          <li>Réglage en hauteur tous les 50 mm</li>
+          <li>Nombreuses options d'accessoires</li>
+          <li>Installation simple et rapide</li>
+          <li>Finition époxy anti-corrosion</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Caractéristique</th><th>Valeur</th></tr>
+          <tr><td>Charge par tablette</td><td>150 – 500 kg</td></tr>
+          <tr><td>Hauteur max.</td><td>jusqu'à 3 m</td></tr>
+          <tr><td>Largeur</td><td>900 – 1 800 mm</td></tr>
+          <tr><td>Profondeur</td><td>300 – 600 mm</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. RAYONNAGE LÉGER -->
+<section class="product-section" id="leger">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">Bureau & Archive</span>
+        <div class="product-header">
+          <div class="num">3</div>
+          <h2>Rayonnage Léger</h2>
+        </div>
+        <p>Le rayonnage léger est la solution économique pour organiser bureaux, archives, réserves et petits entrepôts. Facile à monter sans outils, il s'adapte à tous les espaces.</p>
+        <ul>
+          <li>Capacité jusqu'à 200 kg par tablette</li>
+          <li>Montage sans boulons ni outils</li>
+          <li>Idéal pour archivage et petites pièces</li>
+          <li>Large choix de coloris</li>
+          <li>Structure galvanisée ou époxy</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Caractéristique</th><th>Valeur</th></tr>
+          <tr><td>Charge par tablette</td><td>jusqu'à 200 kg</td></tr>
+          <tr><td>Hauteur max.</td><td>jusqu'à 2,5 m</td></tr>
+          <tr><td>Largeur</td><td>700 – 1 200 mm</td></tr>
+          <tr><td>Profondeur</td><td>200 – 500 mm</td></tr>
+        </table>
+      </div>
+      <div class="img-block">
+        <img src="../images/rayonnage-leger.jpg" alt="Rayonnage Léger" onerror="this.src='https://via.placeholder.com/600x360/243b6e/fff?text=Rayonnage+L%C3%A9ger'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CANTILEVER -->
+<section class="product-section" id="cantilever">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/rayonnage-cantilever.jpg" alt="Rayonnage Cantilever" onerror="this.src='https://via.placeholder.com/600x360/1a2a4a/fff?text=Cantilever'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Longues charges</span>
+        <div class="product-header">
+          <div class="num">4</div>
+          <h2>Rayonnage Cantilever</h2>
+        </div>
+        <p>Spécialement conçu pour le stockage de profilés, tubes, planches, barres et toutes pièces longues qui ne peuvent pas être stockées dans un rayonnage classique.</p>
+        <ul>
+          <li>Idéal pour profiles, tubes, bois, tapis</li>
+          <li>Bras réglables en hauteur</li>
+          <li>Accès facile avec chariot ou pont roulant</li>
+          <li>Structure simple à monter</li>
+          <li>Simple ou double face</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Caractéristique</th><th>Valeur</th></tr>
+          <tr><td>Charge par bras</td><td>jusqu'à 1 000 kg</td></tr>
+          <tr><td>Hauteur max.</td><td>jusqu'à 6 m</td></tr>
+          <tr><td>Longueur des bras</td><td>400 – 1 500 mm</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. ACCUMULATION -->
+<section class="product-section" id="accumulation">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">Haute densité</span>
+        <div class="product-header">
+          <div class="num">5</div>
+          <h2>Rayonnage Accumulation</h2>
+        </div>
+        <p>Le rayonnage par accumulation (drive-in ou push-back) est la solution idéale pour maximiser la densité de stockage en réduisant les allées au minimum.</p>
+        <ul>
+          <li>Gain de surface jusqu'à 80% vs rayonnage classique</li>
+          <li>Gestion LIFO ou FIFO selon le système</li>
+          <li>Idéal pour produits homogènes en grande quantité</li>
+          <li>Drive-in et drive-through disponibles</li>
+          <li>Push-back à gravité</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Caractéristique</th><th>Valeur</th></tr>
+          <tr><td>Charge par palette</td><td>jusqu'à 1 500 kg</td></tr>
+          <tr><td>Profondeur max.</td><td>jusqu'à 7 palettes</td></tr>
+          <tr><td>Hauteur max.</td><td>jusqu'à 10 m</td></tr>
+        </table>
+      </div>
+      <div class="img-block">
+        <img src="../images/rayonnage-accumulation.jpg" alt="Rayonnage Accumulation" onerror="this.src='https://via.placeholder.com/600x360/e8610c/fff?text=Accumulation'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PLATEFORME -->
+<section class="product-section" id="plateforme">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/plateforme.jpg" alt="Plateforme de stockage" style="object-fit:contain;background:#f0f0f0;" onerror="this.src='https://via.placeholder.com/600x360/1a2a4a/fff?text=Plateforme'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Sur mesure</span>
+        <div class="product-header">
+          <div class="num">6</div>
+          <h2>Plateforme de Stockage</h2>
+        </div>
+        <p>La plateforme industrielle permet de doubler ou tripler la surface utile de votre entrepôt en exploitant la hauteur disponible sous plafond.</p>
+        <ul>
+          <li>Conception sur mesure selon vos besoins</li>
+          <li>Charge jusqu'à 1 000 kg/m²</li>
+          <li>Accès par escalier avec garde-corps</li>
+          <li>Plancher en caillebotis ou platelage bois</li>
+          <li>Intégration de rayonnages en dessous et au-dessus</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. DYNAMIQUE -->
+<section class="product-section" id="dynamique">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">FIFO automatique</span>
+        <div class="product-header">
+          <div class="num">7</div>
+          <h2>Rayonnage Dynamique</h2>
+        </div>
+        <p>Le rayonnage dynamique à gravité assure une rotation automatique des produits en mode FIFO (premier entré, premier sorti). Idéal pour les produits périssables ou à date de péremption.</p>
+        <ul>
+          <li>Rotation FIFO automatique et fiable</li>
+          <li>Réduction des erreurs de picking</li>
+          <li>Rouleaux en plastique ou acier</li>
+          <li>Séparateurs de couloirs disponibles</li>
+          <li>Adapté à toutes dimensions de cartons/palettes</li>
+        </ul>
+      </div>
+      <div class="img-block">
+        <img src="../images/rayonnage-dynamique.jpg" alt="Rayonnage Dynamique" onerror="this.src='https://via.placeholder.com/600x360/243b6e/fff?text=Rayonnage+Dynamique'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PLATELAGE FILAIRE -->
+<section class="product-section" id="platelage">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/platelage.jpg" alt="Platelage Filaire" onerror="this.src='https://via.placeholder.com/600x360/e8610c/fff?text=Platelage+Filaire'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Accessoire</span>
+        <div class="product-header">
+          <div class="num">8</div>
+          <h2>Platelage Filaire</h2>
+        </div>
+        <p>Le platelage filaire (wire decking) est une surface de pose en treillis métallique adaptée aux rayonnages à palettes. Il améliore la sécurité en évitant la chute de marchandises.</p>
+        <ul>
+          <li>Sécurise le stockage de petits articles</li>
+          <li>Permet le passage des gicleurs anti-incendie</li>
+          <li>Facile à installer et à déplacer</li>
+          <li>Galvanisé ou époxy</li>
+          <li>Sur mesure selon vos travées</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PALETTE PVC -->
+<section class="product-section" id="palette">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">Hygiénique</span>
+        <div class="product-header">
+          <div class="num">9</div>
+          <h2>Palette PVC</h2>
+        </div>
+        <p>Les palettes en PVC sont une alternative hygiénique et durable aux palettes en bois, idéales pour les industries alimentaires, pharmaceutiques et chimiques.</p>
+        <ul>
+          <li>Légères et résistantes</li>
+          <li>Lavables et hygiéniques</li>
+          <li>Conformes aux normes alimentaires</li>
+          <li>Durée de vie supérieure au bois</li>
+          <li>Disponibles en plusieurs dimensions</li>
+        </ul>
+        <table class="specs-table">
+          <tr><th>Dimension</th><th>Charge statique</th></tr>
+          <tr><td>1 200 × 800 mm</td><td>jusqu'à 5 000 kg</td></tr>
+          <tr><td>1 200 × 1 000 mm</td><td>jusqu'à 6 000 kg</td></tr>
+        </table>
+      </div>
+      <div class="img-block">
+        <img src="../images/palette-pvc.jpg" alt="Palette PVC" onerror="this.src='https://via.placeholder.com/600x360/1a2a4a/fff?text=Palette+PVC'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CASIERS / VESTIAIRES -->
+<section class="product-section" id="casiers">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/casier.jpg" alt="Casiers et Vestiaires" onerror="this.src='https://via.placeholder.com/600x360/e8610c/fff?text=Casiers+%2F+Vestiaires'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Équipement</span>
+        <div class="product-header">
+          <div class="num">10</div>
+          <h2>Casiers / Vestiaires</h2>
+        </div>
+        <p>Une gamme complète d'armoires vestiaires et casiers métalliques pour équiper vos vestiaires, salles de sport, ateliers et espaces de travail.</p>
+        <ul>
+          <li>1, 2 ou 3 portes par casier</li>
+          <li>Serrure à clé, à code ou à padlock</li>
+          <li>Nombreuses couleurs disponibles</li>
+          <li>Structure acier robuste et durable</li>
+          <li>Configurations standard ou sur mesure</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. BAC DE RÉTENTION -->
+<section class="product-section" id="retention">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="product-tag">Sécurité environnementale</span>
+        <div class="product-header">
+          <div class="num">11</div>
+          <h2>Bac de Rétention</h2>
+        </div>
+        <p>Les bacs de rétention sont indispensables pour la collecte des produits dangereux en cas de fuite ou de déversement accidentel, conformément aux réglementations environnementales.</p>
+        <ul>
+          <li>Capacité de rétention 100% du volume stocké</li>
+          <li>Acier galvanisé ou polyéthylène</li>
+          <li>Caillebotis de rehausse inclus</li>
+          <li>Conforme aux normes NFP 15-482 et ICPE</li>
+          <li>Pour fûts, IBC, bidons et palettes</li>
+        </ul>
+      </div>
+      <div class="img-block">
+        <img src="../images/retention.jpg" alt="Bac de Rétention" onerror="this.src='https://via.placeholder.com/600x360/243b6e/fff?text=Bac+de+R%C3%A9tention'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. MOBILIER INDUSTRIEL -->
+<section class="product-section" id="mobilier">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="img-block">
+        <img src="../images/mobilier-industriel.jpg" alt="Mobilier Industriel" onerror="this.src='https://via.placeholder.com/600x360/e8610c/fff?text=Mobilier+Industriel'" />
+      </div>
+      <div class="content-block">
+        <span class="product-tag">Aménagement atelier</span>
+        <div class="product-header">
+          <div class="num">12</div>
+          <h2>Mobilier Industriel</h2>
+        </div>
+        <p>Pour compléter vos installations, nous proposons une gamme de mobilier industriel robuste : établis, armoires d'atelier, chariots de manutention et tables de travail.</p>
+        <ul>
+          <li>Établis acier avec ou sans caissons</li>
+          <li>Armoires à outils et à portes battantes</li>
+          <li>Chariots de manutention et de picking</li>
+          <li>Tables de travail réglables en hauteur</li>
+          <li>Fabrication sur mesure possible</li>
+        </ul>
+        <a href="../contact/index.html" class="btn btn-primary" style="margin-top:14px;">Demander un devis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Besoin d'un devis sur mesure ?</h2>
+    <p>Décrivez votre projet et nos experts vous répondent sous 24h.</p>
+    <a href="../contact/index.html" class="btn btn-outline" style="border-color:#fff;color:#fff;font-size:16px;padding:14px 32px;">Demander un devis gratuit</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-text">Maghreb <span>Rayonnage</span></div>
+        <p>Leader marocain des solutions de stockage industriel depuis plus de 20 ans. Certifié ISO 9001, matériaux CE.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">f</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="#lourd">Rayonnage Lourd</a></li>
+          <li><a href="#mi-lourd">Rayonnage Mi-lourd</a></li>
+          <li><a href="#leger">Rayonnage Léger</a></li>
+          <li><a href="#cantilever">Cantilever</a></li>
+          <li><a href="#accumulation">Accumulation</a></li>
+          <li><a href="#plateforme">Plateforme</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Autres produits</h4>
+        <ul>
+          <li><a href="#dynamique">Dynamique</a></li>
+          <li><a href="#platelage">Platelage Filaire</a></li>
+          <li><a href="#palette">Palette PVC</a></li>
+          <li><a href="#casiers">Casiers / Vestiaires</a></li>
+          <li><a href="#retention">Bac de Rétention</a></li>
+          <li><a href="#mobilier">Mobilier Industriel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+212522351109">📞 +212 5 22 35 11 09</a></li>
+          <li><a href="mailto:contact@maghreb-rayonnage.ma">✉️ contact@maghreb-rayonnage.ma</a></li>
+          <li><a href="../contact/index.html">📍 80 Bd Moulay Slimane, Casablanca</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Maghreb Rayonnage – Tous droits réservés</span>
+      <span>Certifié ISO 9001 | CE | QHSE</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
